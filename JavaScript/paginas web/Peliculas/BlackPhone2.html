@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="BlackPhoneSTYLE.css">
+    <title>Black Phone 2, MOPELIS</title>
+     <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .main-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Sección superior: Poster + Info */
+        .top-section {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 40px;
+            align-items: flex-start;
+        }
+
+        .movie-poster {
+            flex-shrink: 0;
+            width: 400px;
+        }
+
+        .movie-poster img {
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .info-panel {
+            flex: 1;
+            max-width: 600px;
+            /* Efecto Glassmorphism */
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        .info-panel p {
+            color: #ffffff;
+            line-height: 1.6;
+            font-size: 16px;
+            margin: 0;
+            text-align: justify;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .title {
+            color: #ff6b6b;
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Sección del trailer */
+        .trailer-section {
+            margin-left: 460px;
+            margin-top: -300px;
+        }
+
+        .trailer-panel {
+            max-width: 600px;
+            /* Efecto Glassmorphism */
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        .trailer-title {
+            color: #ff6b6b;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-align: center;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .trailer-container {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-bottom: 56.25%; /* Aspect ratio 16:9 */
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .trailer-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 15px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .top-section {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .trailer-section {
+                margin-left: 0;
+                margin-top: 20px;
+            }
+            
+            .trailer-panel {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="top-section">
+            <div class="movie-poster">
+                <img src="FotosPeli/BlackPhone2.jpg" alt="Black Phone 2 Poster">
+            </div>
+            
+            <div class="info-panel">
+                <h1 class="title">The Black Phone 2</h1>
+                <p>Secuela del film de terror The Black Phone (2021), basada en un relato corto escrito por Joe Hill, hijo del mítico autor y rey del terror Stephen King. La historia nos adentra en un lúgubre sótano insonorizado cuyas paredes están manchadas con la sangre de las víctimas que anteriormente estuvieron allí cautivas. Colgado de esas mismas paredes hay un teléfono. Está desconectado, pero cuando ese teléfono comienza a sonar, a través de él pueden escucharse las voces de los niños que un siniestro enmascarado secuestró y asesinó. El Captor está de vuelta en una nueva entrega cargada de suspense, acción y horror.</p>
+            </div>
+        </div>
+
+        <div class="trailer-section">
+            <div class="trailer-panel">
+                <h2 class="trailer-title">VER TRAILER</h2>
+                <div class="trailer-container">
+                    <iframe width="560" height="315" 
+                        src="https://www.youtube.com/embed/a5X5S9kDLUc?si=nBtIZJsrTMj28hLB" 
+                        title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

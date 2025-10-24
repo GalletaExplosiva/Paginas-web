@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="MujerCabaña.css">
+    <title>La mujer del camarote 10, MOPELIS</title>
+     <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .main-container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        /* Sección superior: Poster + Info */
+        .top-section {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 40px;
+            align-items: flex-start;
+        }
+
+        .movie-poster {
+            flex-shrink: 0;
+            width: 600px;
+        }
+
+        .movie-poster img {
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .info-panel {
+            flex: 1;
+            max-width: 600px;
+            /* Efecto Glassmorphism */
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        .info-panel p {
+            color: #ffffff;
+            line-height: 1.6;
+            font-size: 16px;
+            margin: 0;
+            text-align: justify;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        .title {
+            color: #0436da;
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Sección del trailer */
+        .trailer-section {
+            margin-left: 630px;
+            margin-top: -420px;
+        }
+
+        .trailer-panel {
+            max-width: 600px;
+            /* Efecto Glassmorphism */
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+
+        .trailer-title {
+            color: #0436da;
+            font-size: 25px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-align: center;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .trailer-container {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-bottom: 56.25%; /* Aspect ratio 16:9 */
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .trailer-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 15px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .top-section {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .trailer-section {
+                margin-left: 0;
+                margin-top: 20px;
+            }
+            
+            .trailer-panel {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <div class="top-section">
+            <div class="movie-poster">
+                <img src="FotosPeli/MujerCabaña.jpg" alt="Mujer Camarote 10">
+            </div>
+            
+            <div class="info-panel">
+                <h1 class="title">La Mujer del Camarote 10</h1>
+                <p>"La mujer del camarote 10" es un thriller de Ruth Ware sobre Laura Blacklock, una periodista que, en un crucero de lujo, cree presenciar un asesinato cuando ve caer un cuerpo al mar desde un camarote supuestamente vacío. Nadie le cree y, a medida que ocurren extraños sucesos, Laura se da cuenta de que podría ser la próxima víctima, mientras lucha por descubrir la verdad en un ambiente claustrofóbico. </p>
+            </div>
+        </div>
+
+        <div class="trailer-section">
+            <div class="trailer-panel">
+                <h2 class="trailer-title">VER TRAILER</h2>
+                <div class="trailer-container">
+                    <iframe src="https://youtu.be/v0kqkRZHqk4?si=xhQAGEFy4JEZQyEB" 
+                            title="The Woman In Cabin 10" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

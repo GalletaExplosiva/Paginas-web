@@ -1,0 +1,9 @@
+body{
+    background-image:url(FotosPeli/cabina-alparecer-crucero.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    margin: 0; 
+    backdrop-filter:blur(10px);
+}
